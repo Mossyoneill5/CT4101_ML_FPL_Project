@@ -19,13 +19,23 @@ Fantasy Premier League Dataset 2025-2026 (Kaggle):
 
 ## Folder structure 
 
+The main folder contains:
+
+- `README.md` — this file contains instructions on how to run the project
+
+- `requirements.txt`- lists the Python packages and versions required to run the project.
+
+- `.gitignore` — specifies files and folders to exclude from Git.
+  
+ And the following subfolders: 
+
 - `data/` — the dataset and README file. 
 
 - `notebooks/` — the data exploration and modelling notebooks
 
 - `src/` — Python scripts used by the notebooks
 
-- `reports/` — project report files
+- `reports/` — project report files, saved project images, assistance declaration and model card
 
 - `requirements.txt` — required packages and versions
 
@@ -77,14 +87,18 @@ Requires Python version 3.13, the version this was developed and tested on.
 
 ## Run instructions
 
-There are three notebooks in `notebooks/`: `01_exploration.ipynb`, `02_baseline_modelling.ipynb` and `03_model-comparison.ipynb`
+There are five notebooks in `notebooks/`: `01_exploration.ipynb`, `02_baseline_modelling.ipynb`, `03_model-comparison.ipynb`, `04_mlp_model.ipynb` and `05_final_model_evaluation.ipynb`
 
 **NOTE:** When you open any notebook for the first time click **Select Kernel** in the top right and pick the project `.venv` environment.
 
-Run each notebook in any order, open it and click **Restart** and **Run All**:
+The notebooks can be run independently, but I recommended to run them in numerical order to follow the logical flow of the project. Open each notebook and select **Restart** followed by **Run All**.
 
 1. `notebooks/01_exploration.ipynb`. This file runs the data exploration.
 
 2. `notebooks/02_baseline_modelling.ipynb`.  This is the initial baseline models and comparison.
 
-3. `notebooks/03_model_comparison.ipynb`. Comparison of different models with the baseline.
+3. `notebooks/03_model_comparison.ipynb`. Comparison of different classical models with the baseline.
+   
+4. `04_mlp_model.ipynb`. Neural network MLP model and comparison.
+   
+5. `05_final_model_evaluation.ipynb`. Final model evaluation on withheld test set.
