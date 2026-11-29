@@ -33,5 +33,4 @@ def create_bands(actual):
                    labels=["Low (0-30)", "Medium (30-80)", "High (80+)"],
                    include_lowest=True
                    )
-
     return bands
